@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:18-11-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -11,58 +11,73 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
-
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. I opened Fusion 360 and started a new design, then 
+sketched the base plate outline. I added two shaft holes, 
+one above the other, and the small mounting holes on 
+the left side. 
+ 
+2. I extruded the base plate to a suitable thickness and 
+marked two fixed pivot holes on the right side. I kept 
+them mirrored about the center line so both fingers would 
+behave the same.
+<img width="467" height="475" alt="image" src="https://github.com/user-attachments/assets/00c49166-7b29-4626-a1ac-eaa5c792146d" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+3. I created two identical spur gears with the same module 
+and tooth count. This gives a 1:1 ratio, so they turn at 
+equal speed in opposite directions.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+4. I set the distance between the gear centers equal to the 
+pitch diameter. This lets the teeth mesh smoothly without 
+binding or too much backlash.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+5. I placed both gears on their shaft holes and joined them 
+with a gear motion link. Then I rotated one gear to check 
+that the other always turned the opposite way.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+6. I sketched the two cranks and attached one to each gear. 
+I mirrored them so both sides start from the same angle.
+<img width="696" height="658" alt="image" src="https://github.com/user-attachments/assets/4600cc70-9c49-4b93-bd15-9bc0afa5f42a" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+7. I drew the two fingers, with a pin hole at the rear end of 
+each. I added a second hole near the middle, where the 
+connecting link will be attached.
+
+8. I made the two connecting links with a hole at each end. 
+The hole spacing matches the link length I planned for 
+the mechanism.
+
+9. I pinned one end of each link to its fixed pivot on the 
+base plate. I used revolute joints so the links can swing 
+freely without wobbling.
+<img width="550" height="632" alt="image" src="https://github.com/user-attachments/assets/ef4379f9-b2bf-4988-b4a6-7b64cbd33f2d" />
+
+10. I joined the other end of each link to the middle hole of 
+its finger. This joint decides the arc the finger follows 
+when it moves.
+
+11. I connected the free end of each crank to the rear hole 
+of its finger with another revolute joint. Now the gear 
+rotation pushes and pulls the finger through the linkage.
+
+12. I added small spacers between the moving parts so 
+nothing rubs or catches. Then I planned the motor mount 
+for just one gear, since the meshing drives the other.
+<img width="572" height="356" alt="image" src="https://github.com/user-attachments/assets/ada98105-e439-43eb-8746-98c09e7267fa" />
+
+13. I ran the motion study by rotating the driven gear 
+slowly and watched both fingers open and close. They 
+moved evenly, and the tips met at the center.
+
+14. I found a few spots where the motion was tight and the 
+tips didn't quite meet. I fixed this by adjusting the link 
+length and crank angle until the movement was smooth.
 
 ## INPUT: 
-
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
-
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
-
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+<img width="640" height="762" alt="image" src="https://github.com/user-attachments/assets/3fae3a38-52ea-4888-9b3f-66ab5c21fe0d" />
 
 ## OUTPUT:
+<img width="698" height="497" alt="image" src="https://github.com/user-attachments/assets/76decda6-abf1-4f47-8227-cd0b98c2e14f" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
